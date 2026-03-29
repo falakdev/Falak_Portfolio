@@ -7,22 +7,23 @@ import Link from "next/link"
 
 const experiences = [
   {
-    title: "Front End Developer",
-    company: "Devflow",
+    title: "Freelance Software Engineer",
+    company: "Upwork",
     companyUrl: "https://github.com/falakdev",
-    period: "May 2024 — Aug 2024",
+    period: "2024 — Present",
     description:
-      "Built and deployed responsive React/Next.js apps with clean UI and performance tuning. Shipped production builds to cloud platforms and integrated Strapi CMS for content teams.",
-    technologies: ["React", "Next.js", "Tailwind", "Strapi", "Hosting"],
+      "Delivered client-based solutions including backend development and API integrations.Built and deployed custom applications based on client requirements.Improved system performance and ensured reliable, production-ready delivery.",
+    technologies: ["Node.js", "Express.js", "Strapi", "MongoDB", "Render"],
   },
+
   {
     title: "Software Engineer",
     company: "Devflow",
     companyUrl: "https://github.com/falakdev",
-    period: "Jan 2025 — May 2025",
+    period: "May 2024 — Aug 2025",
     description:
-      "Developed secure Node.js/Express backends and Strapi integrations for scalable APIs. Managed MongoDB data, authentication, and deployment flows on cloud platforms and Render.",
-    technologies: ["Node.js", "Express.js", "Strapi", "MongoDB", "Render"],
+      "Developed and maintained backend systems using Python and REST APIs.Built scalable features and improved application performance.Collaborated on real-world projects, focusing on clean architecture and efficient code.",
+    technologies: ["React", "Next.js", "Tailwind", "Strapi", "Hosting"],
   },
 ]
 

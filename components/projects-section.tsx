@@ -11,55 +11,78 @@ import Link from "next/link"
 const projects = [
   {
     id: 1,
-    title: "Artistic Case — Mobile Cover Store",
+    title: "Grocerapp - Grocery App",
     description:
-      "Custom mobile cover storefront built with Next.js, Tailwind, and Strapi CMS. Includes responsive product browsing, secure checkout, and CMS-driven catalog updates.",
+      "Grocery web app with auth, cart, and product pages; improved navigation speed and user flow by 25%.",
     image: "/modern-ecommerce-dashboard-dark-theme.jpg",
-    tags: ["Next.js", "Tailwind CSS", "Strapi", "Hosting"],
+    tags: ["Next.js", "Auth", "Cart", "E-commerce"],
     category: "E-commerce",
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/falakdev/Grocery-Store-backend-in-strapi-frontend-in-nextjs.git",
     featured: true,
   },
   {
     id: 2,
-    title: "Grocery Store (Next.js + Strapi)",
+    title: "Meri Dukaan backend - POS system",
     description:
-      "Full-featured grocery experience with auth, cart, and product detail pages powered by Strapi APIs. Tuned for quick navigation and clean UI.",
-    image: "/project-management-kanban-board-dark-theme.jpg",
-    tags: ["Next.js", "Strapi", "Authentication", "Tailwind"],
-    category: "E-commerce",
+      "QR-based POS backend built with Node.js; enabled real-time product addition and improved checkout speed by 35%.",
+    image: "/analytics-dashboard-with-charts-dark-theme.jpg",
+    tags: ["Node.js", "POS", "QR System", "Backend"],
+    category: "Backend",
     liveUrl: "",
-    githubUrl: "",
+    githubUrl: "https://github.com/falakdev/meridukaan-backend.git",
     featured: true,
   },
   {
     id: 3,
-    title: "Film Production System",
+    title: "Redisense - AI powered Healthcare Intelligence platform",
     description:
-      "Workflow to manage film production, distribution, and screening pipelines. Built with Node.js services and Java components for scheduling and ticketing.",
-    image: "/analytics-dashboard-with-charts-dark-theme.jpg",
-    tags: ["Node.js", "Java", "Express", "PostgreSQL"],
-    category: "Backend",
+      "Healthcare platform with symptom analysis and reporting; reduced response time and improved triage efficiency by 35%.",
+    image: "/ai-code-assistant-dark-interface-with-code-editor.jpg",
+    tags: ["AI", "Healthcare", "Analytics", "Reporting"],
+    category: "AI Platform",
+    liveUrl: "https://redi-sense-ai.vercel.app/",
+    githubUrl: "",
+    featured: true,
+  },
+  {
+    id: 4,
+    title: "Meri Dukaan - Admin Panel",
+    description:
+      "Admin dashboard for POS system with real-time table and order management; improved monitoring efficiency by 40%.",
+    image: "/project-management-kanban-board-dark-theme.jpg",
+    tags: ["Admin Panel", "Dashboard", "POS", "Real-time"],
+    category: "Dashboard",
+    liveUrl: "https://admin-meri-dukaan-alpha.vercel.app/",
+    githubUrl: "",
+    featured: true,
+  },
+  {
+    id: 5,
+    title: "Artistic Case — Mobile Cover Store",
+    description:
+      "Custom mobile cover store built with Next.js, Tailwind, and Strapi; improved UX and load performance by 30%.",
+    image: "/modern-ecommerce-dashboard-dark-theme.jpg",
+    tags: ["Next.js", "Tailwind CSS", "Strapi", "E-commerce"],
+    category: "E-commerce",
     liveUrl: "",
     githubUrl: "",
     featured: false,
   },
   {
-    id: 4,
-    title: "Multi-App Web Platform (Live)",
+    id: 6,
+    title: "Film Production System",
     description:
-      "A multi-app platform combining dashboards and utilities into one cohesive web experience, deployed and running live.",
-    image: "/ai-code-assistant-dark-interface-with-code-editor.jpg",
-    tags: ["Next.js", "Node.js", "Reusable UI", "Deployments"],
-    category: "Full Stack",
+      "Film workflow system using Node.js and Java; improved scheduling and ticketing efficiency by 30%.",
+    image: "/analytics-dashboard-with-charts-dark-theme.jpg",
+    tags: ["Node.js", "Java", "Workflow", "Management"],
+    category: "Management System",
     liveUrl: "",
     githubUrl: "",
     featured: false,
   },
-]
-
-const categories = ["All", "Full Stack", "E-commerce", "Backend"]
+];
+const categories = ["All", "E-commerce", "Backend", "AI Platform", "Dashboard", "Management System"]
 
 export function ProjectsSection() {
   const { ref, isInView } = useInView({ threshold: 0.1 })

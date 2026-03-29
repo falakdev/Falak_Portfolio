@@ -8,16 +8,16 @@ const education = [
   {
     degree: "BS Software Engineering",
     institution: "Superior University",
-    period: "2025",
+    period: "2023 - 2027",
     description: "Innovative Software Engineer crafting modern, data-driven web and AI-powered applications.",
-    gpa: "—",
+    gpa: "3.45",
   },
   {
     degree: "Computer Programming (Diploma)",
     institution: "Superior",
     period: "2025",
     description: "Core programming foundations with hands-on projects in JavaScript and Java.",
-    gpa: "—",
+    
   },
 ]
 

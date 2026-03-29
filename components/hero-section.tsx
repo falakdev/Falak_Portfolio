@@ -88,14 +88,12 @@ export function HeroSection() {
                 Hi, I'm <span className="gradient-text">M.M. Falak Shair</span>
               </h1>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold text-muted-foreground">
-                AI / Web Developer & Software Engineer
+                   AI-Enabled Software Engineer
               </h2>
             </div>
 
             <p className="text-lg text-muted-foreground max-w-xl leading-relaxed">
-              Results-driven engineer crafting modern, scalable products with React, Next.js, Tailwind, and Node.js
-              (Strapi). I enjoy building user-first web apps and AI-powered features that deploy reliably to cloud platforms and
-              Render.
+            Results-driven Software Engineer specializing in building modern, scalable applications using React, Next.js, Tailwind CSS, and Node.js (Strapi). Passionate about creating user-centric web experiences and integrating AI-powered features, with a strong focus on reliable cloud deployment and performance.
             </p>
 
             <div className="flex flex-wrap gap-4">

@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Github, Linkedin, Twitter, Heart } from "lucide-react"
+import { Github, Linkedin, Twitter, Heart, BookOpen } from "lucide-react"
 
 const navLinks = [
   { name: "About", href: "#about" },
@@ -10,9 +10,11 @@ const navLinks = [
 ]
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com", label: "LinkedIn" },
-  { icon: Twitter, href: "https://twitter.com", label: "Twitter" },
+  { icon: Github, href: "https://github.com/falakdev/", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/muhammad-falak-shair/", label: "LinkedIn" },
+  { icon: Twitter, href: "https://x.com/falakshair77488?s=21", label: "Twitter" },
+  { icon: BookOpen, href: "https://www.kaggle.com/helofalak", label: "Kaggle" },
+
 ]
 
 export function Footer() {
@@ -24,7 +26,7 @@ export function Footer() {
             <Link href="/" className="text-xl font-bold gradient-text">
               {"<M.M. Falak Shair />"}
             </Link>
-            <p className="text-sm text-muted-foreground">AI / Web Developer | Software Engineer</p>
+            <p className="text-sm text-muted-foreground">AI-Enabled Software Enginee</p>
           </div>
 
           <nav className="flex flex-wrap justify-center gap-6">

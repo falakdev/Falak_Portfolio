@@ -7,7 +7,7 @@ const _inter = Inter({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Your Name | Full Stack Developer & AI/ML Engineer",
+  title: "Falak Shair | Full Stack Developer & AI/ML Engineer",
   description: "Professional portfolio showcasing full-stack development, AI/ML projects, and innovative solutions",
   generator: "v0.app",
   icons: {

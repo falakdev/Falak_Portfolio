@@ -123,23 +123,6 @@ export function ContactSection() {
                 </Link>
               ))}
             </div>
-
-            <div className="pt-6 border-t border-border">
-              <p className="text-sm text-muted-foreground mb-4">Follow me on</p>
-              <div className="flex gap-3">
-                {socialLinks.map((social) => (
-                  <Link
-                    key={social.label}
-                    href={social.href}
-                    target="_blank"
-                    className="p-3 rounded-lg bg-secondary border border-border hover:border-primary hover:text-primary transition-all duration-300"
-                    aria-label={social.label}
-                  >
-                    <social.icon className="h-5 w-5" />
-                  </Link>
-                ))}
-              </div>
-            </div>
           </div>
 
           {/* Contact Form */}
@@ -215,6 +198,23 @@ export function ContactSection() {
                 <Send className="ml-2 h-4 w-4" />
               </Button>
             </form>
+
+            <div className="pt-6 border-t border-border">
+              <p className="text-sm text-muted-foreground mb-4">Follow me on</p>
+              <div className="flex gap-3 justify-center">
+                {socialLinks.map((social) => (
+                  <Link
+                    key={social.label}
+                    href={social.href}
+                    target="_blank"
+                    className="p-3 rounded-lg bg-secondary border border-border hover:border-primary hover:text-primary transition-all duration-300"
+                    aria-label={social.label}
+                  >
+                    <social.icon className="h-5 w-5" />
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
